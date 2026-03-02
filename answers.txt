@@ -1,2 +1,2 @@
-ScaleGrad Git Assessment
-Name: varsha
+Atomic commits are small commits that contain one logical change.
+They make debugging, review and reverting easier.
