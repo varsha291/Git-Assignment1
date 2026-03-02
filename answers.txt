@@ -1,2 +1,2 @@
-Atomic commits are small commits that contain one logical change.
-They make debugging, review and reverting easier.
+Reset moves branch pointer to previous commit (local use).
+Revert creates new commit that undoes previous commit (safe for team).
