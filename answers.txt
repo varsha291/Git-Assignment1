@@ -1,2 +1,3 @@
 Reset moves branch pointer to previous commit (local use).
 Revert creates new commit that undoes previous commit (safe for team).
+Branches allow parallel development without affecting main code.
